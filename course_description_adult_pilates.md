@@ -4,9 +4,7 @@ Děkujeme za váš zájem přihlásit se na lekce pilates v našem Sportovním c
 
 Dopřejte si chvíli jen pro sebe, příjemný pohyb a čas věnovaný svému tělu.
 
-Naše lekce pilates jsou zaměřené především na **posílení hlubokého stabilizačního systému, zlepšení držení těla, flexibility, rovnováhy a celkové pohybové kondice**.
-
-Pilates představuje šetrnou, ale účinnou formu cvičení, při které se zaměřujeme na správné provedení jednotlivých pohybů, kontrolované dýchání a vědomou práci s vlastním tělem.
+Lekce jsou zaměřené především na správné zapojení středu těla, stabilitu, rovnováhu, koordinaci, protažení zkrácených svalů a posílení těch oslabených. Pilates je vhodné pro ženy i muže a může ho cvičit prakticky každý bez ohledu na věk nebo předchozí zkušenosti. Náročnost i intenzitu cviků vždy upravujeme podle možností jednotlivých účastníků, takže si každý může zvolit variantu, která mu vyhovuje. Lekce máme připravené tak, aby na sebe jednotlivé části navazovaly a celé cvičení dávalo smysl. Pro zpestření využíváme také různé cvičební pomůcky.
 
 Chceme, abyste si z každé lekce odnášeli nejen příjemný pocit z pohybu, ale také větší pohybovou jistotu, lepší vnímání vlastního těla a novou energii do každodenního života.
 
